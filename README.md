@@ -5,7 +5,6 @@
 I design and build Android products that combine reliable engineering, clear user journeys, and measurable business value. My work spans Kotlin and Jetpack Compose, backend integrations, data analysis, requirements discovery, and translating stakeholder needs into maintainable software solutions.
 
 [![GitHub](https://img.shields.io/badge/GitHub-0xBoJackk-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xBoJackk)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/0xBoJackk)
 
 ---
 
