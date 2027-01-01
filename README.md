@@ -26,10 +26,9 @@ Android developer and business analysis professional with hands-on experience de
 |---|---|---|
 | Kotlin, Java | Requirements gathering | REST APIs and API gateways |
 | Jetpack Compose | Process analysis | Spring Boot |
-| Android SDK | User stories and acceptance criteria | SQL, MongoDB, Firebase |
+| Android SDK | User stories and acceptance criteria | SQL Firebase |
 | Material 3 | Market and ROI analysis | Postman and API testing |
-| Retrofit and Hilt | Stakeholder communication | Python and data analysis |
-| Architecture Components | KPIs and metrics | Docker and cloud services |
+| Retrofit and Hilt | Stakeholder communication | 
 
 ---
 
